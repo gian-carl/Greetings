@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', function() {
     const cursor = document.getElementById('cursor');
     const particlesContainer = document.getElementById('particles');
     
-    const message = "happy teacher's day";
+    const message = "happy teacher's day po!!";
     let index = 0;
     let isDeleting = false;
     let typingSpeed = 150;
